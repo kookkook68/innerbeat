@@ -86,8 +86,11 @@ footer a{color:var(--sub)}
 
 <section id="pricing">
   <h2>Pricing</h2>
-  <div class="price" style="grid-template-columns:1fr;max-width:520px"><div class="card" style="border:2px solid var(--acc)"><strong>Free</strong><p>Everything in the app, no ads, no account.</p></div></div>
-  <p class="note">It's free right now. If paid features ever come, everything you can use today stays free for early users.</p>
+  <div class="price" style="grid-template-columns:repeat(2,minmax(0,1fr))">
+    <div class="card"><strong>Free</strong><p>Measuring · breathing sessions with before/after · your last 30 days of history. Free forever, no ads, no account.</p></div>
+    <div class="card" style="border:2px solid var(--acc)"><strong>Pro · $19.99 / year</strong><p>Tag cards · weekly view · 30/90-day trends · full history · CSV export. 14-day free trial.</p><p class="note" style="margin:6px 0 0">Or $3.99 / month · $39.99 once, keep forever.</p></div>
+  </div>
+  <p class="note">The beta is fully free — Pro included.</p>
 </section>
 
 <section id="beta">
